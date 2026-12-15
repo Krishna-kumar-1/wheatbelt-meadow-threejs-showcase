@@ -51,3 +51,21 @@ Open `index.html` in any modern browser (WebGL2). No build step, no server neede
 ## Licence
 
 MIT — see `LICENSE`. Third-party techniques credited above keep their own licences.
+## Repository layout
+
+| Path | What it is |
+| --- | --- |
+| `index.html` | The whole scene — Three.js setup, grass/water/sky shaders, terrain, trees, and the hero |
+| `assets/` | Supporting assets loaded by the scene |
+| `docs/` | Screenshots used in this README |
+| `icon.webp` | Project icon |
+| `LICENSE` | MIT licence text |
+
+## About the creator
+
+Built by **Krish** ([@Krishna-kumar-1](https://github.com/Krishna-kumar-1)), a 3D animated Shorts creator working with Three.js + Blender pipelines. This meadow is the proof-of-craft environment behind the Krish Clips channel — the same instanced-grass, one-sun lighting, and water techniques feed the channel's 3D story Shorts.
+
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white) ![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
+
+- 🎥 Watch the Shorts: [@KrishClips5000](https://www.youtube.com/@KrishClips5000)
+- 🧑‍💻 More projects: [github.com/Krishna-kumar-1](https://github.com/Krishna-kumar-1)
